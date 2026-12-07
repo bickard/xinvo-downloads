@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<notification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" id="conformance-update-261201.R2" created="2026-12-07T17:25:25.1741153+00:00" from="2026-12-07T17:25:25.1741153+00:00" until="">
+  <actions>
+    <action kind="Download" link="" command="conformance-install" argument="ZF.FX-extended" />
+  </actions>
+  <messages>
+    <message lang="">
+      <title>Conformance update available</title>
+      <text>Version 261201 (revision 2) of the conformance standard "ZUGFeRD 2.5.2 | Factur-X 1.09.2" is available as an update.</text>
+    </message>
+    <message lang="bg">
+      <title>Налична актуализация на Conformance</title>
+      <text>Налична е като актуализация версия 261201 (ревизия 2) на стандарта Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2".</text>
+    </message>
+    <message lang="cs">
+      <title>K dispozici je aktualizace Conformance</title>
+      <text>Verze 261201 (revize 2) standardu Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" je k dispozici jako aktualizace.</text>
+    </message>
+    <message lang="da">
+      <title>Conformance-opdatering tilgængelig</title>
+      <text>Version 261201 (revision 2) af Conformance-standarden "ZUGFeRD 2.5.2 | Factur-X 1.09.2" er tilgængelig som opdatering.</text>
+    </message>
+    <message lang="de">
+      <title>Conformance-Update verfügbar</title>
+      <text>Für den Conformance-Standard "ZUGFeRD 2.5.2 | Factur-X 1.09.2" ist die Version 261201 (Revision 2) als Update verfügbar.</text>
+    </message>
+    <message lang="el">
+      <title>Διαθέσιμη ενημέρωση Conformance</title>
+      <text>Η έκδοση 261201 (αναθεώρηση 2) του προτύπου Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" είναι διαθέσιμη ως ενημέρωση.</text>
+    </message>
+    <message lang="es">
+      <title>Actualización de conformidad disponible</title>
+      <text>La versión 261201 (revisión 2) del estándar de conformidad "ZUGFeRD 2.5.2 | Factur-X 1.09.2" está disponible como actualización.</text>
+    </message>
+    <message lang="et">
+      <title>Conformance-värskendus on saadaval</title>
+      <text>Conformance-standardi "ZUGFeRD 2.5.2 | Factur-X 1.09.2" versioon 261201 (parandus 2) on saadaval värskendusena.</text>
+    </message>
+    <message lang="fi">
+      <title>Conformance-päivitys saatavilla</title>
+      <text>Conformance-standardin "ZUGFeRD 2.5.2 | Factur-X 1.09.2" versio 261201 (revisio 2) on saatavilla päivityksenä.</text>
+    </message>
+    <message lang="fr">
+      <title>Mise à jour de conformité disponible</title>
+      <text>La version 261201 (révision 2) du standard de conformité « ZUGFeRD 2.5.2 | Factur-X 1.09.2 » est disponible comme mise à jour.</text>
+    </message>
+    <message lang="ga">
+      <title>Nuashonrú Conformance ar fáil</title>
+      <text>Tá leagan 261201 (leasú 2) den Chaighdeán Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" ar fáil mar nuashonrú.</text>
+    </message>
+    <message lang="hr">
+      <title>Dostupno Conformance ažuriranje</title>
+      <text>Verzija 261201 (revizija 2) standarda Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" dostupna je kao ažuriranje.</text>
+    </message>
+    <message lang="hu">
+      <title>Conformance-frissítés elérhető</title>
+      <text>A(z) "ZUGFeRD 2.5.2 | Factur-X 1.09.2" Conformance-szabvány 261201. verziója (2. revízió) elérhető frissítésként.</text>
+    </message>
+    <message lang="is">
+      <title>Conformance-uppfærsla í boði</title>
+      <text>Útgáfa 261201 (endurskoðun 2) Conformance-staðalsins "ZUGFeRD 2.5.2 | Factur-X 1.09.2" er í boði sem uppfærsla.</text>
+    </message>
+    <message lang="it">
+      <title>Aggiornamento di conformità disponibile</title>
+      <text>La versione 261201 (revisione 2) dello standard di conformità "ZUGFeRD 2.5.2 | Factur-X 1.09.2" è disponibile come aggiornamento.</text>
+    </message>
+    <message lang="lt">
+      <title>Prieinamas Conformance atnaujinimas</title>
+      <text>Conformance standarto "ZUGFeRD 2.5.2 | Factur-X 1.09.2" versija 261201 (peržiūra 2) prieinama kaip atnaujinimas.</text>
+    </message>
+    <message lang="lv">
+      <title>Pieejams Conformance atjauninājums</title>
+      <text>Conformance standarta "ZUGFeRD 2.5.2 | Factur-X 1.09.2" versija 261201 (revīzija 2) ir pieejama kā atjauninājums.</text>
+    </message>
+    <message lang="mt">
+      <title>Aġġornament ta' Conformance disponibbli</title>
+      <text>Il-verżjoni 261201 (reviżjoni 2) tal-istandard Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" hija disponibbli bħala aġġornament.</text>
+    </message>
+    <message lang="nl">
+      <title>Conformiteitsupdate beschikbaar</title>
+      <text>Versie 261201 (revisie 2) van de conformiteitsstandaard "ZUGFeRD 2.5.2 | Factur-X 1.09.2" is beschikbaar als update.</text>
+    </message>
+    <message lang="no">
+      <title>Conformance-oppdatering tilgjengelig</title>
+      <text>Versjon 261201 (revisjon 2) av Conformance-standarden "ZUGFeRD 2.5.2 | Factur-X 1.09.2" er tilgjengelig som oppdatering.</text>
+    </message>
+    <message lang="pl">
+      <title>Dostępna aktualizacja Conformance</title>
+      <text>Wersja 261201 (rewizja 2) standardu Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" jest dostępna jako aktualizacja.</text>
+    </message>
+    <message lang="pt">
+      <title>Atualização de conformidade disponível</title>
+      <text>A versão 261201 (revisão 2) da norma de conformidade "ZUGFeRD 2.5.2 | Factur-X 1.09.2" está disponível como atualização.</text>
+    </message>
+    <message lang="ro">
+      <title>Actualizare Conformance disponibilă</title>
+      <text>Versiunea 261201 (revizuirea 2) a standardului Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" este disponibilă ca actualizare.</text>
+    </message>
+    <message lang="sk">
+      <title>K dispozícii je aktualizácia Conformance</title>
+      <text>Verzia 261201 (revízia 2) štandardu Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" je k dispozícii ako aktualizácia.</text>
+    </message>
+    <message lang="sl">
+      <title>Na voljo je posodobitev Conformance</title>
+      <text>Različica 261201 (revizija 2) standarda Conformance "ZUGFeRD 2.5.2 | Factur-X 1.09.2" je na voljo kot posodobitev.</text>
+    </message>
+    <message lang="sv">
+      <title>Conformance-uppdatering tillgänglig</title>
+      <text>Version 261201 (revision 2) av Conformance-standarden "ZUGFeRD 2.5.2 | Factur-X 1.09.2" är tillgänglig som uppdatering.</text>
+    </message>
+  </messages>
+</notification>

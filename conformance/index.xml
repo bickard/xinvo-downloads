@@ -1,9 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed>
-  <package path="ZF.FX/basic.cfrm" ident="ZF.FX-basic" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | BASIC" />
-  <package path="ZF.FX/en16931.cfrm" ident="ZF.FX-en16931" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | EN 16931" />
-  <package path="ZF.FX/extended.cfrm" ident="ZF.FX-extended" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | EXTENDED" />
-  <package path="ZF.FX/extended-b2b-fr.cfrm" ident="ZF.FX-extended-b2b-fr" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | EXTENDED-B2B-FR" />
-  <package path="ZF.FX/extended-ctc-fr.cfrm" ident="ZF.FX-extended-ctc-fr" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | EXTENDED-CTC-FR" />
-  <bundle path="ZF.FX/all.xinpkg" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | Bundle" />
+  <bundle path="ZF.FX/ZF.FX-bundle(261201.2).xinpkg" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2" />
 </feed>
