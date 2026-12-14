@@ -2,7 +2,7 @@
 <feed>
   <bundle path="ZF.FX/ZF.FX-bundle(261201.2).xinpkg" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | UN/CEFACT CII D22B" />
   <bundle path="ZF.FX/ZF.FX-bundle(261212.1).xinpkg" release="261212.R1" standards="ZUGFeRD 2.6.0 | Factur-X 1.10.0 | UN/CEFACT CII D25A-1" />
-  <package path="ZF.FX/basic(261201).cfrm" ident="ZF.FX-basic" name="BASIC" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | UN/CEFACT CII D22B" />
+  <package path="ZF.FX/basic(261201).cfrm" ident="ZF.FX-basic" name="BASIC" release="261201.R3" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | UN/CEFACT CII D22B" />
   <package path="ZF.FX/en16931(261201).cfrm" ident="ZF.FX-en16931" name="EN 16931" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | UN/CEFACT CII D22B" />
   <package path="ZF.FX/extended-b2b-fr(261201).cfrm" ident="ZF.FX-extended-b2b-fr" name="EXTENDED-B2B-FR" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | UN/CEFACT CII D22B" />
   <package path="ZF.FX/extended-ctc-fr(261201).cfrm" ident="ZF.FX-extended-ctc-fr" name="EXTENDED-CTC-FR" release="261201.R2" standards="ZUGFeRD 2.5.2 | Factur-X 1.09.2 | UN/CEFACT CII D22B" />
