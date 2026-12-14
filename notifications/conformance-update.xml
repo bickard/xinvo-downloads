@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<notification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" id="conformance-update-261201.R2" created="2026-12-07T17:25:25.1741153+00:00" from="2026-12-07T17:25:25.1741153+00:00" until="">
+<notification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" id="conformance-update" created="2026-12-08T08:34:31.8517451+00:00" from="2026-12-08T08:34:31.8517451+00:00" until="">
   <actions>
     <action kind="Download" link="" command="conformance-install" argument="ZF.FX-extended" />
   </actions>
